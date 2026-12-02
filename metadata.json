@@ -1,0 +1,6 @@
+{
+  "name": "Pathfinder Ω-001 — Computational Scaling Laboratory",
+  "description": "Isolated mathematical research sandbox for square matrix multiplication, exact arithmetic complexity instrumentation, numerical verification, and asymptotic scaling analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
